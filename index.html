@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografis Perdagangan Pasar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .chat-message {
+            animation: fadeInMessage 0.3s ease-out forwards;
+        }
+        @keyframes fadeInMessage {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+
+    <div class="container mx-auto px-4 py-12 md:py-24">
+        <header class="text-center mb-12">
+            <h1 class="text-3xl md:text-5xl font-bold text-teal-400">Dasar-Dasar Perdagangan Pasar</h1>
+            <p class="mt-2 text-gray-400 md:text-lg max-w-2xl mx-auto">Sebuah panduan infografis untuk memulai perjalananmu di dunia trading.</p>
+        </header>
+
+        <!-- Section: What is Market Trading -->
+        <section id="apa-itu" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mb-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 2a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm-2-2a2 2 0 01-2-2V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 2a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm6 2a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm-2-2a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2v12a2 2 0 01-2 2zm-4 0a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm6-4a2 2 0 01-2-2V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2zm-4 0a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2z"></path></svg>
+                Apa Itu Perdagangan Pasar?
+            </h2>
+            <p class="text-gray-300 md:text-lg leading-relaxed">
+                Perdagangan pasar adalah proses membeli dan menjual aset keuangan, seperti saham, mata uang, atau komoditas, dengan tujuan mendapatkan keuntungan dari fluktuasi harganya. Ini dilakukan di berbagai pasar global yang beroperasi hampir 24 jam sehari.
+            </p>
+        </section>
+
+        <!-- Section: Types of Markets -->
+        <section id="jenis-pasar" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mb-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                Jenis-Jenis Pasar
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+                <div class="p-6 rounded-xl bg-gray-700 hover:bg-gray-600 transition-colors duration-300">
+                    <h3 class="font-bold text-lg text-teal-400 mb-2">Saham (Stocks)</h3>
+                    <p class="text-gray-300 text-sm">Membeli kepemilikan di perusahaan publik.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-700 hover:bg-gray-600 transition-colors duration-300">
+                    <h3 class="font-bold text-lg text-teal-400 mb-2">Valas (Forex)</h3>
+                    <p class="text-gray-300 text-sm">Memperdagangkan pasangan mata uang dari seluruh dunia.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-700 hover:bg-gray-600 transition-colors duration-300">
+                    <h3 class="font-bold text-lg text-teal-400 mb-2">Kripto (Crypto)</h3>
+                    <p class="text-gray-300 text-sm">Membeli dan menjual mata uang digital seperti Bitcoin dan Ethereum.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-700 hover:bg-gray-600 transition-colors duration-300">
+                    <h3 class="font-bold text-lg text-teal-400 mb-2">Komoditas</h3>
+                    <p class="text-gray-300 text-sm">Membeli dan menjual barang mentah seperti emas, minyak, dan gandum.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Key Trading Tools -->
+        <section id="alat-utama" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mb-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-2.485 0-4.5 2.015-4.5 4.5S9.515 17 12 17s4.5-2.015 4.5-4.5S14.485 8 12 8z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v2m0 16v2m8.485-8.485l-1.414-1.414m-14.142 14.142l-1.414-1.414m14.142-14.142l-1.414 1.414M3.515 3.515l1.414 1.414m14.142-14.142l-1.414 1.414M3.515 20.485l1.414-1.414M22 12h-2M4 12H2"></path></svg>
+                Alat Perdagangan Utama
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+                <div class="flex items-start p-4 rounded-xl bg-gray-700">
+                    <svg class="w-6 h-6 mt-1 text-teal-400 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 2a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm-2-2a2 2 0 01-2-2V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 2a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm6 2a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm-2-2a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2v12a2 2 0 01-2 2zm-4 0a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm6-4a2 2 0 01-2-2V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2zm-4 0a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Platform Perdagangan</h4>
+                        <p class="text-gray-300 text-sm">Antarmuka untuk mengeksekusi order, melihat harga real-time, dan menganalisis grafik.</p>
+                    </div>
+                </div>
+                <div class="flex items-start p-4 rounded-xl bg-gray-700">
+                    <svg class="w-6 h-6 mt-1 text-teal-400 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6a2 2 0 012-2h2a2 2 0 012 2v6m-4 0a2 2 0 002 2h2a2 2 0 002-2m-4 0h-2m-6 2a2 2 0 002-2h-2zm0 0a2 2 0 012-2h-2zm-2-2a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2v12a2 2 0 01-2 2z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Analisis Teknis</h4>
+                        <p class="text-gray-300 text-sm">Menggunakan grafik, pola, dan indikator untuk memprediksi pergerakan harga di masa depan.</p>
+                    </div>
+                </div>
+                <div class="flex items-start p-4 rounded-xl bg-gray-700">
+                    <svg class="w-6 h-6 mt-1 text-teal-400 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Jurnal Perdagangan</h4>
+                        <p class="text-gray-300 text-sm">Mencatat setiap transaksi dan alasan di baliknya untuk belajar dari pengalaman.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Basic Strategies -->
+        <section id="strategi-dasar" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mb-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.485 9.168 5 7.5 5S4.168 5.485 3 6.253v13C4.168 18.515 5.832 18 7.5 18s3.332.485 4.5 1.253m0-13C13.168 5.485 14.832 5 16.5 5s3.332.485 4.5 1.253v13C19.832 18.515 18.168 18 16.5 18s-3.332.485-4.5 1.253"></path></svg>
+                Strategi Dasar
+            </h2>
+            <p class="text-gray-300 md:text-lg leading-relaxed mb-6">
+                Tidak ada strategi yang sempurna, tetapi pemahaman dasar ini bisa menjadi fondasi:
+            </p>
+            <ul class="space-y-4 text-gray-300">
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.007 12.007 0 002.944 12.007c-.45 4.5 1.542 8.441 6.845 10.551M12 2.944c2.81 0 5.46.732 7.788 2.062M12 2.944a8.995 8.995 0 017.065 4.414M3.208 12.007c.45-4.5 1.542-8.441 6.845-10.551"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Analisis Tren</h4>
+                        <p class="text-gray-300 text-sm">Mengidentifikasi arah pergerakan pasar (naik, turun, atau datar) dan berdagang sesuai arah tersebut.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Scalping</h4>
+                        <p class="text-gray-300 text-sm">Membuka dan menutup posisi dalam waktu singkat untuk mendapatkan keuntungan kecil dari pergerakan harga yang cepat.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section: Risk Management -->
+        <section id="manajemen-risiko" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mb-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v2"></path></svg>
+                Manajemen Risiko
+            </h2>
+            <p class="text-gray-300 md:text-lg leading-relaxed mb-6">
+                Ini adalah aspek terpenting dalam trading. Tanpa manajemen risiko yang tepat, modalmu bisa habis dalam sekejap.
+            </p>
+            <ul class="space-y-4 text-gray-300">
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 18.364A9 9 0 0012 3v1m-1 10h-2m-2-2h4m-4 2h4m-2 2v2m0 2v-2"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Stop-Loss</h4>
+                        <p class="text-gray-300 text-sm">Secara otomatis menutup posisi yang merugi pada level harga yang sudah ditentukan untuk membatasi kerugian.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 11l3 3m0 0l3-3m-3 3v4m-3 2h6a2 2 0 002-2V7a2 2 0 00-2-2h-6a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Ukuran Posisi</h4>
+                        <p class="text-gray-300 text-sm">Menentukan seberapa besar modal yang akan kamu risikokan pada setiap perdagangan.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section: Psychology & Discipline -->
+        <section id="psikologi" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mb-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                Psikologi & Disiplin
+            </h2>
+            <p class="text-gray-300 md:text-lg leading-relaxed mb-6">
+                Emosi bisa menjadi musuh terburuk trader. Mengelola psikologi sangat krusial untuk kesuksesan jangka panjang.
+            </p>
+            <ul class="space-y-4 text-gray-300">
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Kesabaran</h4>
+                        <p class="text-gray-300 text-sm">Menunggu peluang terbaik dan tidak terburu-buru masuk atau keluar pasar.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 21h7a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0013.586 3H7a2 2 0 00-2 2v11a2 2 0 002 2h3z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Disiplin</h4>
+                        <p class="text-gray-300 text-sm">Mengikuti rencana trading tanpa dipengaruhi oleh emosi seperti ketakutan atau keserakahan.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- NEW Section: Broker Review -->
+        <section id="ulasan-broker" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mb-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927a.75.75 0 011.902 0l2.25 4.542a.75.75 0 00.67.485l5.01.727a.75.75 0 01.417 1.279l-3.626 3.535a.75.75 0 00-.217.664l.856 5.01a.75.75 0 01-1.088.791L12 18.067l-4.49-2.36a.75.75 0 01-1.088-.791l.856-5.01a.75.75 0 00-.217-.664L2.83 10.038a.75.75 0 01.417-1.28l5.01-.727a.75.75 0 00.67-.485l2.25-4.542z"></path></svg>
+                Ulasan Broker
+            </h2>
+            <p class="text-gray-300 md:text-lg leading-relaxed mb-6">
+                Memilih broker yang tepat adalah keputusan penting. Lakukan riset menyeluruh untuk memastikan kredibilitas dan keamanan.
+            </p>
+            <ul class="space-y-4 text-gray-300">
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.007 12.007 0 002.944 12.007c-.45 4.5 1.542 8.441 6.845 10.551M12 2.944c2.81 0 5.46.732 7.788 2.062M12 2.944a8.995 8.995 0 017.065 4.414M3.208 12.007c.45-4.5 1.542-8.441 6.845-10.551"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Regulasi dan Keamanan Dana</h4>
+                        <p class="text-gray-300 text-sm">Pastikan broker teregulasi oleh otoritas keuangan yang kredibel. Cari tahu cara broker melindungi dana klien.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M17 17h.01"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Syarat Perdagangan dan Biaya</h4>
+                        <p class="text-gray-300 text-sm">Bandingkan spread, komisi, dan biaya lainnya. Pahami leverage, minimum deposit, dan syarat penarikan dana.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <svg class="w-6 h-6 mr-3 text-teal-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9h8m-8 4h8m-8 4h8M3 4h18a2 2 0 012 2v10a2 2 0 01-2 2H3a2 2 0 01-2-2V6a2 2 0 012-2z"></path></svg>
+                    <div>
+                        <h4 class="font-bold text-teal-400">Platform & Dukungan Pelanggan</h4>
+                        <p class="text-gray-300 text-sm">Cek kemudahan penggunaan platform dan kualitas layanan dukungan pelanggan. Pilihlah yang sesuai dengan kebutuhanmu.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section: Key Features -->
+        <section id="fitur-kunci" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.485 9.168 5 7.5 5S4.168 5.485 3 6.253v13C4.168 18.515 5.832 18 7.5 18s3.332.485 4.5 1.253m0-13C13.168 5.485 14.832 5 16.5 5s3.332.485 4.5 1.253v13C19.832 18.515 18.168 18 16.5 18s-3.332.485-4.5 1.253"></path></svg>
+                Fitur Kunci: Kalender Ekonomi & Login Klien
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                <div class="p-6 rounded-xl bg-gray-700 hover:bg-gray-600 transition-colors duration-300">
+                    <h3 class="font-bold text-lg text-teal-400 mb-2">Kalender Ekonomi</h3>
+                    <p class="text-gray-300 text-sm">
+                        Mengetahui jadwal rilis data ekonomi penting (seperti data inflasi, suku bunga, dan laporan ketenagakerjaan) yang dapat menyebabkan volatilitas pasar.
+                    </p>
+                </div>
+                <div class="p-6 rounded-xl bg-gray-700 hover:bg-gray-600 transition-colors duration-300">
+                    <h3 class="font-bold text-lg text-teal-400 mb-2">Login Klien</h3>
+                    <p class="text-gray-300 text-sm">
+                        Memastikan hanya pengguna terverifikasi yang dapat mengakses dan mengelola akun trading mereka, menjaga keamanan dana dan data pribadi.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Daily Trading Signals -->
+        <section id="daily-signals" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mt-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                Sinyal Trading Harian
+            </h2>
+            <div class="bg-yellow-800 text-yellow-200 p-4 rounded-xl mb-6 shadow-inner">
+                <p class="font-bold text-lg mb-2">Peringatan Penting!</p>
+                <p class="text-sm">Sinyal di bawah ini adalah untuk tujuan edukasi dan demonstrasi. **Jangan pernah menggunakannya untuk trading nyata.**</p>
+            </div>
+            
+            <!-- Form to add new signals -->
+            <form id="signal-form" class="bg-gray-700 p-6 rounded-xl shadow-md mb-8">
+                <h3 class="text-xl font-bold text-teal-400 mb-4">Tambahkan Sinyal Baru</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-4">
+                    <div class="col-span-1 md:col-span-1">
+                        <label for="signal-asset" class="block text-sm font-medium text-gray-400 mb-1">Aset</label>
+                        <input type="text" id="signal-asset" placeholder="Contoh: BTC/USD" required class="w-full p-2 rounded-lg bg-gray-900 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-teal-400">
+                    </div>
+                    <div class="col-span-1 md:col-span-1">
+                        <label for="signal-direction" class="block text-sm font-medium text-gray-400 mb-1">Arah</label>
+                        <select id="signal-direction" required class="w-full p-2 rounded-lg bg-gray-900 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-teal-400">
+                            <option value="Beli">Beli</option>
+                            <option value="Jual">Jual</option>
+                        </select>
+                    </div>
+                    <div class="col-span-1 md:col-span-1">
+                        <label for="signal-price" class="block text-sm font-medium text-gray-400 mb-1">Harga</label>
+                        <input type="number" id="signal-price" step="0.01" placeholder="Harga masuk" required class="w-full p-2 rounded-lg bg-gray-900 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-teal-400">
+                    </div>
+                    <div class="col-span-1 md:col-span-1">
+                        <label for="signal-take-profit" class="block text-sm font-medium text-gray-400 mb-1">Ambil Keuntungan (TP)</label>
+                        <input type="number" id="signal-take-profit" step="0.01" placeholder="Harga TP" required class="w-full p-2 rounded-lg bg-gray-900 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-teal-400">
+                    </div>
+                    <div class="col-span-1 md:col-span-1">
+                        <label for="signal-stop-loss" class="block text-sm font-medium text-gray-400 mb-1">Hentikan Kerugian (SL)</label>
+                        <input type="number" id="signal-stop-loss" step="0.01" placeholder="Harga SL" required class="w-full p-2 rounded-lg bg-gray-900 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-teal-400">
+                    </div>
+                </div>
+                <div class="text-right mt-4">
+                    <button type="submit" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 transition-colors duration-300 text-white font-bold shadow-md">
+                        <svg class="w-5 h-5 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        Tambahkan Sinyal
+                    </button>
+                </div>
+            </form>
+
+            <div id="signals-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+                <!-- User-submitted signals will be injected here by JavaScript -->
+            </div>
+            <p id="signals-loading-indicator" class="text-gray-500 text-center mt-8">Memuat sinyal...</p>
+        </section>
+
+        <!-- Section: Discussion Room -->
+        <section id="ruang-diskusi" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg mt-12 fade-in">
+            <h2 class="text-2xl md:text-4xl font-bold text-teal-400 flex items-center mb-6">
+                <svg class="w-8 h-8 md:w-10 md:h-10 mr-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 4v-4z"></path></svg>
+                Ruang Diskusi
+            </h2>
+            <p class="text-gray-300 md:text-lg leading-relaxed mb-6">
+                Bergabunglah dalam diskusi dengan trader lain.
+            </p>
+            <!-- User ID Display -->
+            <div class="mb-4 text-sm text-gray-400">
+                ID Pengguna Anda: <span id="user-id" class="font-mono text-teal-300">Memuat...</span>
+            </div>
+            <!-- Discussion Messages -->
+            <div id="messages-container" class="bg-gray-900 h-96 overflow-y-auto rounded-lg p-4 mb-4 space-y-4 shadow-inner">
+                <p id="loading-indicator" class="text-gray-500 text-center">Memuat pesan...</p>
+            </div>
+            <!-- Message Input Form -->
+            <form id="message-form" class="flex flex-col md:flex-row gap-4">
+                <input type="text" id="message-input" placeholder="Ketik pesan Anda di sini..." class="flex-grow p-3 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-teal-400">
+                <button type="submit" class="p-3 rounded-lg bg-teal-500 hover:bg-teal-600 transition-colors duration-300 text-white font-bold shadow-md">Kirim</button>
+            </form>
+        </section>
+
+    </div>
+
+    <script type="module">
+        // Firebase SDK imports
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, getDoc, addDoc, setDoc, updateDoc, deleteDoc, onSnapshot, collection, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Constants from the environment
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = JSON.parse(typeof __firebase_config !== 'undefined' ? __firebase_config : '{}');
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        let db;
+        let auth;
+        let userId;
+
+        // HTML elements
+        const userIdElement = document.getElementById('user-id');
+        const messagesContainer = document.getElementById('messages-container');
+        const messageForm = document.getElementById('message-form');
+        const messageInput = document.getElementById('message-input');
+        const loadingIndicator = document.getElementById('loading-indicator');
+        
+        // Signal-related elements
+        const signalForm = document.getElementById('signal-form');
+        const signalsContainer = document.getElementById('signals-container');
+        const signalsLoadingIndicator = document.getElementById('signals-loading-indicator');
+        const signalAssetInput = document.getElementById('signal-asset');
+        const signalDirectionInput = document.getElementById('signal-direction');
+        const signalPriceInput = document.getElementById('signal-price');
+        const signalTakeProfitInput = document.getElementById('signal-take-profit');
+        const signalStopLossInput = document.getElementById('signal-stop-loss');
+
+        // Function to initialize and authenticate with Firebase
+        async function initFirebase() {
+            try {
+                // Initialize Firebase app and services
+                const app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+
+                // Authenticate the user
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                // Listen for authentication state changes
+                onAuthStateChanged(auth, (user) => {
+                    if (user) {
+                        userId = user.uid;
+                        // Display the full userId on the UI
+                        userIdElement.textContent = userId;
+                        // Start listening for messages and signals after successful authentication
+                        startMessageListener();
+                        startSignalListener();
+                    } else {
+                        userIdElement.textContent = 'Tidak Terautentikasi';
+                    }
+                });
+
+            } catch (error) {
+                console.error("Error initializing Firebase:", error);
+                userIdElement.textContent = 'Error';
+            }
+        }
+        
+        // Function to start the real-time message listener
+        function startMessageListener() {
+            if (!db || !userId) {
+                console.error("Firestore atau User ID tidak tersedia.");
+                return;
+            }
+
+            // Path for public data
+            const discussionPath = `artifacts/${appId}/public/data/discussions`;
+            const discussionsCollectionRef = collection(db, discussionPath);
+            
+            // Listen for new messages in real-time
+            onSnapshot(discussionsCollectionRef, (snapshot) => {
+                loadingIndicator.style.display = 'none'; // Hide loading indicator
+                messagesContainer.innerHTML = ''; // Clear messages before adding new ones
+                const messages = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+
+                // Sort messages by timestamp
+                messages.sort((a, b) => a.timestamp?.toMillis() - b.timestamp?.toMillis());
+
+                messages.forEach(msg => {
+                    const messageElement = document.createElement('div');
+                    messageElement.className = 'chat-message p-3 rounded-xl bg-gray-700 break-words';
+                    const timestamp = msg.timestamp ? new Date(msg.timestamp.toMillis()).toLocaleString() : 'Tidak diketahui';
+
+                    // Highlight messages from the current user
+                    const isCurrentUser = msg.userId === userId;
+                    if (isCurrentUser) {
+                        messageElement.classList.add('bg-teal-600', 'text-white', 'self-end');
+                    } else {
+                        messageElement.classList.add('bg-gray-700', 'text-gray-200');
+                    }
+
+                    messageElement.innerHTML = `
+                        <p class="font-bold text-teal-300 text-sm mb-1">${isCurrentUser ? 'Anda' : msg.userId.substring(0, 8) + '...'}</p>
+                        <p class="text-sm">${msg.message}</p>
+                        <p class="text-xs text-gray-400 mt-1">${timestamp}</p>
+                    `;
+                    messagesContainer.appendChild(messageElement);
+                });
+
+                // Scroll to the bottom of the messages container
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            }, (error) => {
+                console.error("Error listening for messages:", error);
+                loadingIndicator.textContent = 'Gagal memuat pesan.';
+            });
+        }
+
+        // Function to start the real-time signal listener
+        function startSignalListener() {
+            if (!db || !userId) {
+                console.error("Firestore atau User ID tidak tersedia.");
+                return;
+            }
+            
+            const signalsPath = `artifacts/${appId}/public/data/signals`;
+            const signalsCollectionRef = collection(db, signalsPath);
+
+            onSnapshot(signalsCollectionRef, (snapshot) => {
+                signalsLoadingIndicator.style.display = 'none';
+                signalsContainer.innerHTML = '';
+                const signals = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+                
+                // Sort by timestamp
+                signals.sort((a, b) => b.timestamp?.toMillis() - a.timestamp?.toMillis());
+
+                if (signals.length === 0) {
+                    signalsContainer.innerHTML = '<p class="text-gray-500 text-center col-span-full">Belum ada sinyal yang ditambahkan.</p>';
+                    return;
+                }
+
+                signals.forEach(signal => {
+                    const signalElement = document.createElement('div');
+                    signalElement.className = 'p-6 rounded-xl bg-gray-700 shadow-md flex flex-col';
+                    
+                    const directionColor = signal.direction === 'Beli' ? 'text-green-400' : 'text-red-400';
+                    const directionBgColor = signal.direction === 'Beli' ? 'bg-green-600' : 'bg-red-600';
+                    const timestamp = signal.timestamp ? new Date(signal.timestamp.toMillis()).toLocaleString() : 'Tidak diketahui';
+                    
+                    signalElement.innerHTML = `
+                        <div class="flex items-center justify-between mb-2">
+                            <h4 class="font-bold text-lg text-white">${signal.asset}</h4>
+                            <span class="px-3 py-1 rounded-full text-sm font-semibold ${directionBgColor}">${signal.direction}</span>
+                        </div>
+                        <p class="text-sm text-gray-300 mb-2">Harga: $${parseFloat(signal.price).toFixed(2)}</p>
+                        <div class="space-y-1">
+                            <p class="text-sm text-gray-400"><span class="font-semibold text-green-300">Ambil Keuntungan (TP):</span> $${parseFloat(signal.takeProfit).toFixed(2)}</p>
+                            <p class="text-sm text-gray-400"><span class="font-semibold text-red-300">Hentikan Kerugian (SL):</span> $${parseFloat(signal.stopLoss).toFixed(2)}</p>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-4">Ditambahkan oleh: ${signal.userId.substring(0, 8) + '...'} pada ${timestamp}</p>
+                    `;
+                    
+                    signalsContainer.appendChild(signalElement);
+                });
+            }, (error) => {
+                console.error("Error listening for signals:", error);
+                signalsLoadingIndicator.textContent = 'Gagal memuat sinyal.';
+            });
+        }
+
+
+        // Handle message form submission
+        messageForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const messageText = messageInput.value.trim();
+
+            if (messageText === '' || !db || !userId) {
+                return; // Do nothing if input is empty or not authenticated
+            }
+            
+            // Reference to the discussions collection
+            const discussionPath = `artifacts/${appId}/public/data/discussions`;
+            const discussionsCollectionRef = collection(db, discussionPath);
+
+            try {
+                // Add a new message to the Firestore collection
+                await addDoc(discussionsCollectionRef, {
+                    userId: userId,
+                    message: messageText,
+                    timestamp: serverTimestamp()
+                });
+                messageInput.value = ''; // Clear the input field
+            } catch (error) {
+                console.error("Error adding document: ", error);
+            }
+        });
+        
+        // Handle signal form submission
+        signalForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const asset = signalAssetInput.value.trim();
+            const direction = signalDirectionInput.value;
+            const price = signalPriceInput.value;
+            const takeProfit = signalTakeProfitInput.value;
+            const stopLoss = signalStopLossInput.value;
+
+            if (!asset || !price || !takeProfit || !stopLoss || !db || !userId) {
+                console.error("Semua kolom sinyal harus diisi.");
+                return;
+            }
+
+            const signalsPath = `artifacts/${appId}/public/data/signals`;
+            const signalsCollectionRef = collection(db, signalsPath);
+
+            try {
+                await addDoc(signalsCollectionRef, {
+                    userId: userId,
+                    asset: asset,
+                    direction: direction,
+                    price: parseFloat(price),
+                    takeProfit: parseFloat(takeProfit),
+                    stopLoss: parseFloat(stopLoss),
+                    timestamp: serverTimestamp()
+                });
+
+                // Clear the form fields after submission
+                signalAssetInput.value = '';
+                signalPriceInput.value = '';
+                signalTakeProfitInput.value = '';
+                signalStopLossInput.value = '';
+            } catch (error) {
+                console.error("Error adding signal:", error);
+            }
+        });
+
+        // Initialize the app on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            const faders = document.querySelectorAll('.fade-in');
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.2
+            };
+
+            const appearOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+
+            // Start Firebase initialization
+            initFirebase();
+        });
+    </script>
+</body>
+</html>
